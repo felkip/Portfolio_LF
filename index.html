@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04112b">
+  <meta name="description" content="Portfólio de Luís Felipe Carmelo da Silva, estudante de Ciência da Computação.">
+  <title data-i18n="pageTitle">Luís Felipe Carmelo da Silva — Portfólio</title>
+  <noscript><style>.title-screen { display: none !important; }</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#hero-title" data-i18n="skipLink">Pular para o conteúdo</a>
+
+  <div class="title-screen" id="title-screen" role="dialog" aria-modal="true" aria-labelledby="title-heading">
+    <div class="title-screen__stripe" aria-hidden="true"></div>
+    <button class="language-toggle title-screen__language" id="language-toggle-title" type="button" aria-label="Mudar idioma para inglês" aria-pressed="false">
+      <span data-language-toggle-label>EN</span>
+    </button>
+    <div class="title-screen__content">
+      <p class="eyebrow" data-i18n="titleEyebrow">PORTFÓLIO PESSOAL</p>
+      <br>
+      <h1 id="title-heading">LUÍS FELIPE</h1>
+      <button class="title-screen__enter" id="enter-site" type="button" aria-label="Entrar no portfólio" data-i18n-aria-label="enterLabel">
+        <span data-i18n="enterPrompt">
+        Pressione qualquer tecla ou toque na tela
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <main id="site-content" class="site-content">
+    <noscript>
+      <p class="noscript-note" data-i18n="noscriptNote">As interações da grade de projetos precisam de JavaScript. Você ainda pode acessar o perfil pelo link do GitHub.</p>
+    </noscript>
+    <header class="site-header">
+      <a class="brand-mark" href="#inicio" aria-label="Luís Felipe, início" data-i18n-aria-label="brandLabel">LF<span>.</span></a>
+      <div class="site-header__controls">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Mudar idioma para inglês" aria-pressed="false">
+          <span data-language-toggle-label>EN</span>
+        </button>
+        <button class="simple-mode-toggle" id="simple-mode-toggle" type="button" aria-pressed="false">
+          Modo simples: desligado
+        </button>
+        <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">
+          Som: desligado
+        </button>
+        <button class="achievements-toggle" id="achievements-toggle" type="button" aria-expanded="false" aria-controls="achievements-panel" aria-label="Conquistas" data-i18n-aria-label="achievementsButton">
+          <span data-i18n="achievementsButton">Conquistas</span>
+          <span class="achievements-toggle__count" id="achievements-count" aria-hidden="true">0/6</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="section-map-dock">
+      <button class="section-map-toggle" id="section-map-toggle" type="button" aria-expanded="false" aria-controls="section-map" aria-label="Abrir mapa de seções" data-i18n-aria-label="mapToggleOpenLabel">
+        <span class="section-map-toggle__icon" id="section-map-toggle-icon" aria-hidden="true">+</span>
+        <span data-i18n="mapTitle">Mapa</span>
+      </button>
+      <nav class="section-map" id="section-map" aria-label="Mapa de seções" data-i18n-aria-label="mapLabel" hidden>
+        <p class="section-map__title" data-i18n="mapTitle">Mapa</p>
+        <ol class="section-map__list">
+          <li><a class="section-map__link" href="#inicio" data-section-link="inicio" data-i18n="mapHome">Início</a></li>
+          <li><a class="section-map__link" href="#status" data-section-link="status" data-i18n="mapStatus">Status</a></li>
+          <li><a class="section-map__link" href="#projetos" data-section-link="projetos" data-i18n="mapProjects">Projetos</a></li>
+          <li><a class="section-map__link" href="#contato" data-section-link="contato" data-i18n="mapContact">Contato</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="achievements-panel" id="achievements-panel" aria-labelledby="achievements-title" hidden>
+      <div class="achievements-panel__header">
+        <h2 id="achievements-title" data-i18n="achievementsTitle">Conquistas</h2>
+        <button class="achievements-panel__close" id="achievements-close" type="button" aria-label="Fechar conquistas" data-i18n-aria-label="achievementsClose">×</button>
+      </div>
+      <p class="achievements-panel__summary" id="achievements-summary"></p>
+      <ul class="achievements-list" id="achievements-list"></ul>
+    </section>
+
+    <div class="achievement-toasts" id="achievement-toasts" aria-live="polite" aria-atomic="false"></div>
+
+    <div class="style-rank" id="style-rank" role="status" aria-label="Rank de estilo" data-i18n-aria-label="rankLabel" aria-live="polite">
+      <span class="style-rank__label" aria-hidden="true">STYLE</span>
+      <strong id="rank-value">D</strong>
+      <span class="style-rank__meter" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </span>
+    </div>
+
+    <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <div class="hero__titlebar">
+          <p class="eyebrow" data-i18n="heroEyebrow">PORTFÓLIO · 2026</p>
+        </div>
+        <div class="hero__content">
+          <h1 id="hero-title" tabindex="-1">Luís Felipe<br><span>Carmelo da Silva</span></h1>
+          <p class="hero__intro" data-i18n="heroIntro">Estudo Ciência da Computação e gosto de transformar ideia em projeto. Aqui estão os que já saíram do papel.</p>
+        </div>
+      </div>
+      <div class="hero__decoration" aria-hidden="true">
+        <span class="hero__orbit hero__orbit--one"></span>
+        <span class="hero__initials">LF</span>
+      </div>
+    </section>
+
+    <section class="status-section section-shell" id="status" aria-labelledby="status-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="statusEyebrow">ARQUIVO DO JOGADOR</p>
+        <h2 id="status-title" data-i18n="statusTitle">Status</h2>
+      </div>
+      <dl class="status-panel">
+        <div class="status-panel__row">
+          <dt data-i18n="nameLabel">Nome</dt>
+          <dd>Luís Felipe Carmelo da Silva</dd>
+        </div>
+        <div class="status-panel__row">
+          <dt data-i18n="classLabel">Classe</dt>
+          <dd data-i18n="classValue">Estudante de Ciência da Computação</dd>
+        </div>
+        <div class="status-panel__row">
+          <dt data-i18n="skillsLabel">Armas</dt>
+          <dd class="skill-list">
+            <span>Java</span><span>Python</span><span>TypeScript</span>
+            <span>JavaScript</span><span>HTML</span><span>CSS</span>
+          </dd>
+        </div>
+        <div class="status-panel__row">
+          <dt data-i18n="missionLabel">Missão</dt>
+          <dd data-i18n="missionValue">Revisando e melhorando</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="projects-section section-shell" id="projetos" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="projectsEyebrow">MAPA DE PROGRESSO</p>
+        <h2 id="projects-title" data-i18n="projectsTitle">Projetos</h2>
+      </div>
+      <p class="projects-instructions" id="grid-instructions" data-i18n="gridInstructions">Toque num nó, ou use as setas do teclado, pra ativar um projeto. Os nós menores são as tecnologias que eu uso.</p>
+      <div class="project-layout">
+        <div class="sphere-grid" id="sphere-grid" role="group" aria-label="Mapa de projetos em nós" data-i18n-aria-label="gridLabel" aria-describedby="grid-instructions">
+          <span class="sphere-grid__dial" aria-hidden="true"></span>
+          <svg class="sphere-grid__lines" viewBox="0 0 360 360" aria-hidden="true">
+            <polygon class="sphere-grid__outer-hex" points="180,26 292,93 292,267 180,334 68,267 68,93"></polygon>
+            <polygon class="sphere-grid__inner-hex" points="180,126 226,153 226,207 180,234 134,207 134,153"></polygon>
+
+            <line x1="180" y1="26" x2="68" y2="93" data-grid-project-index="0"></line>
+            <line x1="68" y1="93" x2="68" y2="180" data-grid-project-index="0"></line>
+            <line x1="292" y1="93" x2="180" y2="26" data-grid-project-index="1"></line>
+            <line x1="292" y1="93" x2="292" y2="180" data-grid-project-index="1"></line>
+            <line x1="68" y1="180" x2="68" y2="267" data-grid-project-index="2"></line>
+            <line x1="68" y1="267" x2="180" y2="334" data-grid-project-index="2"></line>
+            <line x1="292" y1="180" x2="292" y2="267" data-grid-project-index="3"></line>
+            <line x1="292" y1="267" x2="180" y2="334" data-grid-project-index="3"></line>
+
+            <line x1="180" y1="180" x2="68" y2="93" data-grid-project-index="0"></line>
+            <line x1="180" y1="180" x2="292" y2="93" data-grid-project-index="1"></line>
+            <line x1="180" y1="180" x2="68" y2="267" data-grid-project-index="2"></line>
+            <line x1="180" y1="180" x2="292" y2="267" data-grid-project-index="3"></line>
+
+            <line x1="180" y1="180" x2="180" y2="26"></line>
+            <line x1="180" y1="180" x2="180" y2="334"></line>
+            <line x1="180" y1="180" x2="68" y2="180"></line>
+            <line x1="180" y1="180" x2="292" y2="180"></line>
+            <line x1="180" y1="180" x2="180" y2="108" data-extra-connection></line>
+            <line x1="180" y1="108" x2="180" y2="26" data-extra-connection></line>
+
+            <line x1="180" y1="180" x2="180" y2="126"></line>
+            <line x1="180" y1="180" x2="226" y2="153"></line>
+            <line x1="180" y1="180" x2="226" y2="207"></line>
+            <line x1="180" y1="180" x2="180" y2="234"></line>
+            <line x1="180" y1="180" x2="134" y2="207"></line>
+            <line x1="180" y1="180" x2="130" y2="145" data-grid-project-index="0"></line>
+            <line x1="68" y1="93" x2="130" y2="145" data-grid-project-index="0"></line>
+
+            <circle class="sphere-grid__socket" cx="180" cy="126" r="3"></circle>
+            <circle class="sphere-grid__socket" cx="226" cy="153" r="3"></circle>
+            <circle class="sphere-grid__socket" cx="226" cy="207" r="3"></circle>
+            <circle class="sphere-grid__socket" cx="180" cy="234" r="3"></circle>
+            <circle class="sphere-grid__socket" cx="134" cy="207" r="3"></circle>
+          </svg>
+          <div class="sphere-grid__nodes" id="sphere-grid-nodes">
+            <button class="project-node project-node--project project-node--cs-start" type="button" data-project-index="0" aria-label="Ativar projeto CS_start, Python" data-i18n-project-label aria-pressed="false">CS</button>
+            <button class="project-node project-node--project project-node--eat-easy" type="button" data-project-index="1" aria-label="Ativar projeto Eat_Easy, TypeScript" data-i18n-project-label aria-pressed="false">EAT</button>
+            <button class="project-node project-node--project project-node--netlook" type="button" data-project-index="2" aria-label="Ativar projeto Netlook_Projeto, CSS" data-i18n-project-label aria-pressed="false">NET</button>
+            <button class="project-node project-node--project project-node--album" type="button" data-project-index="3" aria-label="Ativar projeto Album_DragonBall, CSS" data-i18n-project-label aria-pressed="false">ALB</button>
+
+            <span class="tech-node tech-node--java">Java</span>
+            <span class="tech-node tech-node--javascript">Js</span>
+            <span class="tech-node tech-node--html">HTML</span>
+            <span class="tech-node tech-node--css">CSS</span>
+            <span class="tech-node tech-node--python">Python</span>
+
+            <button class="project-node project-node--locked project-node--extra" id="extra-node" type="button" aria-label="Extra bloqueado. Ative os quatro projetos para liberar." aria-pressed="false">???</button>
+            <span class="project-node project-node--center" role="img" aria-label="Nó central LF" data-i18n-aria-label="centerNodeLabel">LF</span>
+          </div>
+        </div>
+        <aside class="project-panel" id="project-panel" aria-live="polite" aria-atomic="true">
+          <div class="project-panel__titlebar">
+            <p class="eyebrow" id="panel-eyebrow">PROJETO EM DESTAQUE</p>
+          </div>
+          <div class="project-panel__content">
+            <h3 id="panel-title">CS_start</h3>
+            <p class="project-panel__technology" id="panel-technology">Python</p>
+            <p class="project-panel__demo-status" id="panel-demo-status" hidden></p>
+            <p id="panel-description">Um projeto pessoal pra ajudar estudantes e curiosos que querem entrar na área de tecnologia, principalmente em Ciência da Computação.</p>
+            <figure class="project-panel__preview" id="panel-preview" hidden>
+              <img id="panel-preview-image" src="" alt="">
+            </figure>
+            <div class="project-panel__actions">
+              <a class="button button--primary project-panel__link" id="panel-demo-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Abrir demonstração</a>
+              <a class="button button--outline project-panel__link" id="panel-link" href="https://github.com/felkip/CS_start" target="_blank" rel="noopener noreferrer">Ver código no GitHub</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <p class="unlock-counter" id="unlock-counter" aria-live="polite">Extra bloqueado. Ative os 4 projetos pra liberar (0/4)</p>
+    </section>
+
+    <section class="contact-section section-shell" id="contato" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="contactEyebrow">CANAL DE COMUNICAÇÃO</p>
+        <h2 id="contact-title" data-i18n="contactTitle">Contato</h2>
+      </div>
+      <div class="codec-window">
+        <div class="codec-window__bar">
+          <span data-i18n="codecStatus">CODEC · CONEXÃO ABERTA</span>
+          <span class="codec-window__signal" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+        <div class="codec-window__body">
+          <div class="profile-photo">
+            <img id="profile-photo" src="assets/foto.png" alt="Foto de Luís Felipe" data-i18n-alt="profilePhotoAlt" width="160" height="160" loading="lazy" decoding="async">
+            <span id="profile-fallback" aria-hidden="true">LF</span>
+          </div>
+          <div class="codec-window__message">
+            <p data-i18n="contactMessage">Tem uma ideia, uma dúvida ou quer trocar uma ideia sobre algum projeto? Me chama pelo GitHub.</p>
+            <a class="button button--codec" href="https://github.com/felkip" target="_blank" rel="noopener noreferrer" aria-label="Abrir o GitHub de Luís Felipe em nova aba" data-i18n-aria-label="contactLinkLabel">github.com/felkip</a>
+          </div>
+        </div>
+      </div>
+      <!-- Adicione seu e-mail e LinkedIn aqui quando quiser incluí-los. -->
+    </section>
+
+    <footer class="site-footer">
+      <p class="site-footer__notice">
+        <span data-i18n="footerReferences">Referências visuais: menus de Persona 3 e Persona 4, Sphere Grid de Final Fantasy X, codec de Metal Gear e rank de estilo de Devil May Cry 3.</span>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
