@@ -71,18 +71,3 @@ python -m http.server 5500
 Depois, abra [http://localhost:5500](http://localhost:5500) no navegador. Para encerrar o servidor, volte ao terminal e pressione `Ctrl+C`.
 
 > É recomendável usar um servidor local em vez de abrir `index.html` diretamente. Assim, os caminhos dos arquivos e a preferência de idioma/modo funcionam de forma mais parecida com a publicação real.
-
-## Onde atualizar o conteúdo
-
-- **Projetos, descrições, demonstrações, repositórios e prévias:** array `projects` em `js/main.js`.
-- **Traduções da interface:** objeto `translations` em `js/main.js`; textos HTML usam atributos `data-i18n*` em `index.html`.
-- **Conteúdo e estrutura das seções:** `index.html`.
-- **Cores, fontes, espaçamento e responsividade:** variáveis e regras em `css/style.css`.
-- **Foto de perfil:** substitua `assets/foto.png` ou ajuste o caminho no HTML.
-- **Orientações visuais:** consulte [`design-system.md`](./design-system.md).
-
-## Publicação
-
-Quando estiver pronto para publicar, o site pode ser hospedado no GitHub Pages. Para o repositório pessoal `felkip.github.io`, mantenha `index.html` na raiz e configure o Pages para publicar a partir da branch e pasta corretas. Antes de publicar, teste os caminhos das imagens e as URLs de demonstração usando um servidor local.
-
-
